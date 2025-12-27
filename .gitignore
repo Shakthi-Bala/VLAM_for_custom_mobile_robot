@@ -13,3 +13,6 @@ log/
 *.tmp
 *.swp
 .DS_Store
+build/
+install/
+log/
