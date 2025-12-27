@@ -1,0 +1,15 @@
+# ROS / colcon build outputs (never commit)
+build/
+install/
+log/
+
+# VSCode generated DB (huge)
+.vscode/
+**/.vscode/browse.vc.db
+**/.vscode/*.db
+
+# Common junk
+*.log
+*.tmp
+*.swp
+.DS_Store
