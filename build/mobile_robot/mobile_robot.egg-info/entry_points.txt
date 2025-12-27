@@ -1,0 +1,3 @@
+[console_scripts]
+cmd_vel_bridge = mobile_robot.cmd_vel_bridge:main
+

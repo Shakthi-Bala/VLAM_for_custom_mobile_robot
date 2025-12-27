@@ -1,0 +1,18 @@
+rtabmap:
+  ros__parameters:
+
+    # Optimizer
+    Optimizer/Strategy: "1"          # GTSAM
+    Optimizer/GravitySigma: "0.3"
+    Optimizer/Robust: "true"
+
+    # IMU fusion options
+    IMU/FilteringStrategy: "Madgwick"
+    IMU/MadgwickGain: "0.01"
+    IMU/TimeSync: "true"
+
+    # Gravity-aware odom usage
+    Mem/UseOdomGravity: "true"
+
+    # Recommended for localization
+    RGBD/OptimizeMaxError: "2.0"

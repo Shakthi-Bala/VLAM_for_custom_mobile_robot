@@ -1,0 +1,14 @@
+digraph G {
+"base_link" -> "oak-d-base-frame"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"odom" -> "base_link"[label=" Broadcaster: default_authority\nAverage rate: 50.2\nBuffer length: 5.0\nMost recent transform: 1764483038.628189\nOldest transform: 1764483033.628156\n"];
+"oak-d-base-frame" -> "oak"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"oak-d-base-frame" -> "oak_rgb_camera_optical_frame"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link" -> "Left_Back"[label=" Broadcaster: default_authority\nAverage rate: 20.231\nBuffer length: 4.943\nMost recent transform: 1764483038.591072\nOldest transform: 1764483033.648165\n"];
+"base_link" -> "Right_Back"[label=" Broadcaster: default_authority\nAverage rate: 20.231\nBuffer length: 4.943\nMost recent transform: 1764483038.591072\nOldest transform: 1764483033.648165\n"];
+"base_link" -> "Left_Front"[label=" Broadcaster: default_authority\nAverage rate: 10.204\nBuffer length: 4.9\nMost recent transform: 1764483038.591072\nOldest transform: 1764483033.691053\n"];
+"base_link" -> "Right_Front"[label=" Broadcaster: default_authority\nAverage rate: 10.204\nBuffer length: 4.9\nMost recent transform: 1764483038.591072\nOldest transform: 1764483033.691053\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1764483038.6331148"[ shape=plaintext ] ;
+}->"odom";
+}
